@@ -1,0 +1,64 @@
+[
+
+  {
+    "code": "18.03.17.2008",
+    "name": "Desa Gedung Raja, Hulu Sungkai, Lampung Utara",
+    "lat": -4.6393,
+    "lng": 104.6763
+  },
+
+  {
+    "code": "33.19.03.2002",
+    "name": "Desa Tanjungkarang, Jati, Kudus",
+    "lat": -6.8414,
+    "lng": 110.8361
+  },
+  {
+    "code": "33.74.10.1012",
+    "name": "Kelurahan Sambiroto, Tembalang, Semarang",
+    "lat": -7.0559,
+    "lng": 110.4383
+  },
+  {
+    "code": "31.72.01.1001",
+    "name": "Kelurahan Kedaung Kali Angke",
+    "lat": -6.1354,
+    "lng": 106.7339
+  },
+  {
+    "code": "31.72.01.1002",
+    "name": "Kelurahan Kapuk",
+    "lat": -6.1186,
+    "lng": 106.7461
+  },
+  {
+    "code": "31.73.05.1001",
+    "name": "Kelurahan Rawamangun",
+    "lat": -6.1944,
+    "lng": 106.8794
+  },
+  {
+    "code": "31.74.02.1001",
+    "name": "Kelurahan Kalideres",
+    "lat": -6.1478,
+    "lng": 106.7008
+  },
+  {
+    "code": "32.75.01.1001",
+    "name": "Kelurahan Braga",
+    "lat": -6.9175,
+    "lng": 107.6191
+  },
+  {
+    "code": "32.75.02.1002",
+    "name": "Kelurahan Tamansari",
+    "lat": -6.9147,
+    "lng": 107.6098
+  },
+  {
+    "code": "33.71.01.1001",
+    "name": "Kelurahan Sekayu",
+    "lat": -6.9931,
+    "lng": 110.4203
+  }
+]
